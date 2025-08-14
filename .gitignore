@@ -1,1 +1,3 @@
-.venv/
+venv/
+spartan-amphora-431707-u7-4ec657400505.json
+*.pyc
